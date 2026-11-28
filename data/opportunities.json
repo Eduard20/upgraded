@@ -2238,5 +2238,45 @@
     ],
     "kind": "Festival & culture",
     "badge": "Interesting"
+  },
+  {
+    "id": "itu-ai-for-good-trust-in-action-2026",
+    "title": "Trust in action · ITU AI for Good webinar",
+    "host": "ITU AI for Good · Progress",
+    "location": "Online",
+    "region": "Global",
+    "topics": [
+      "AI",
+      "Engineering"
+    ],
+    "role": "Audience",
+    "durationDays": 1,
+    "dateStart": "2026-12-02",
+    "dateEnd": "2026-12-02",
+    "deadline": null,
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Online viewing link provided by ITU. The Neural Network account is free.",
+    "costs": "No fee listed for online attendance.",
+    "eligibility": "Use the organizer’s viewing link, or register for a Neural Network account to add the event to your agenda.",
+    "summary": "December 2, 21:00–22:00 Dubai time (18:00–19:00 Geneva per the ITU calendar). Philip Miller of Progress demonstrates how retrieval gives AI relevant context and how permissions, evidence checks and human approval constrain its actions.",
+    "caution": "Vendor-led demonstration. ITU lists replay access via its Neural Network platform; public replay availability is not confirmed.",
+    "verifiedAt": "2026-11-28",
+    "links": [
+      {
+        "label": "Official webinar and registration",
+        "url": "https://aiforgood.itu.int/event/trust-in-action-putting-context-and-control-to-work/"
+      },
+      {
+        "label": "ITU calendar (Geneva time)",
+        "url": "https://aiforgood.itu.int/ai-events-calendar/"
+      },
+      {
+        "label": "Organizer-linked YouTube stream",
+        "url": "https://www.youtube.com/watch?v=oYnm6B8v7O8"
+      }
+    ],
+    "kind": "Conference",
+    "badge": "Interesting"
   }
 ]
