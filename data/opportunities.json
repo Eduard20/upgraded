@@ -2278,5 +2278,50 @@
     ],
     "kind": "Conference",
     "badge": "Interesting"
+  },
+  {
+    "id": "collectors-hub-dsf-december-2026",
+    "title": "Collectors Hub · free Dubai car show",
+    "host": "Dubai Shopping Festival · DSF Auto Season",
+    "location": "City Walk and Coca-Cola Arena precinct, Dubai, UAE",
+    "region": "UAE",
+    "topics": [
+      "Motorsport",
+      "Family",
+      "Culture"
+    ],
+    "role": "Visitor",
+    "durationDays": 2,
+    "dateStart": "2026-12-19",
+    "dateEnd": "2026-12-20",
+    "deadline": null,
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Free outdoor access at Collectors Hub. Coca-Cola Arena also lists free entry to its adjacent Winter Market.",
+    "costs": "Simulator fees and other optional activity costs are not published.",
+    "eligibility": "Family entertainment is advertised. Simulator age limits are unconfirmed.",
+    "summary": "See classic cars, supercars and desert 4×4s on December 19–20. A supercar parade heads toward Dubai Autodrome on December 19. The adjacent Winter Market runs 13:00–22:00 UAE time on both days, with food, a choir and a vintage motor show.",
+    "caution": "The market hours do not apply to Collectors Hub. The car show’s hours and parade departure time are not published. The Rolling Race at Dubai Autodrome is a separate event.",
+    "verifiedAt": "2026-11-29",
+    "links": [
+      {
+        "label": "Official DSF Auto Season and supercar parade",
+        "url": "https://www.visitdubai.com/en/dubai-shopping-festival-2027/autoseason"
+      },
+      {
+        "label": "Coca-Cola Arena Winter Market hours",
+        "url": "https://coca-cola-arena.com/family/2213/coca-cola-arena-winter-market"
+      },
+      {
+        "label": "Festival programme announcement",
+        "url": "https://www.wam.ae/en/article/c3efg2m-dubai-shopping-festival-unveils-45-day-programme"
+      },
+      {
+        "label": "Arena event calendar and free entry",
+        "url": "https://coca-cola-arena.com/"
+      }
+    ],
+    "kind": "Festival & culture",
+    "badge": "Interesting"
   }
 ]
