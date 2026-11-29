@@ -2323,5 +2323,42 @@
     ],
     "kind": "Festival & culture",
     "badge": "Interesting"
+  },
+  {
+    "id": "dubai-cold-supermoon-2026",
+    "title": "Cold Supermoon · Dubai moonrise and telescope night",
+    "host": "Dubai Astronomy Group (guided programme)",
+    "location": "Dubai; guided programme at SEE Institute, The Sustainable City",
+    "region": "UAE",
+    "topics": [
+      "Science",
+      "Astronomy",
+      "Family"
+    ],
+    "role": "Visitor",
+    "durationDays": 1,
+    "dateStart": "2026-12-24",
+    "dateEnd": "2026-12-24",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Free self-guided moonrise; separate paid guided event.",
+    "costs": "Free to watch outdoors on your own. Guided event: AED 100 general admission or AED 80 for children under 13.",
+    "eligibility": "The guided event welcomes all ages and requires advance registration. No ticket needed to view the Moon independently.",
+    "summary": "On December 24, look east-northeast (61°) around 17:58 Dubai time for the free moonrise. At SEE Institute, the guided programme runs 19:00–21:00, with astronomer Q&A at 19:45, a planetarium show at 20:00 and telescope viewing at 20:30.",
+    "caution": "Find an unobstructed east-northeast horizon for moonrise; clouds or buildings may delay the view. The exact full phase is at 05:28 Dubai time that morning. Guided event availability can change.",
+    "verifiedAt": "2026-11-29",
+    "links": [
+      {
+        "label": "Dubai Astronomy Group programme and tickets",
+        "url": "https://dubaiastronomy.com/event/final-supermoon-of-2026/"
+      },
+      {
+        "label": "Dubai December moonrise and phase times",
+        "url": "https://www.timeanddate.com/moon/united-arab-emirates/dubai?month=12"
+      }
+    ],
+    "kind": "Festival & culture",
+    "badge": "Interesting"
   }
 ]
