@@ -683,20 +683,24 @@
     "deadline": null,
     "availability": "open",
     "funding": "free",
-    "summary": "Multi-month AI-agent development competition; finale advertised for the first week of May 2027.",
+    "summary": "Build an original AI agent. The Chamber lists January 2027 for prototype, pitch deck and demo video submissions, and the first week of May for the Dubai final. Workshops and webinars are optional.",
     "fundingSummary": "Free entry, workshops and mentorship. Four winners receive US$150,000 each.",
     "costs": "Prizes are not participation or travel funding. Development time, travel and business obligations are not covered by a generic grant.",
     "eligibility": "Individuals or teams of up to six; all ages, with category-specific rules. Original participant-owned intellectual property is required. Winners must establish a Dubai company.",
-    "caution": "English page says registration until January 2027, without an exact day; older Arabic material says December. Verify the current deadline. This is not a short funded retreat. Registration closes in December 2026 per Dubai government and Business Wire releases; the prototype, pitch deck and demo video are due around January 2027.",
-    "verifiedAt": "2026-11-02",
+    "caution": "The current Chamber timeline and FAQ list January 2027 for registration closing but give no exact day. The October launch announcement said December 2026. Register early rather than relying on an assumed cutoff. Finalists must attend in person in Dubai.",
+    "verifiedAt": "2026-11-29",
     "links": [
       {
-        "label": "Official competition",
-        "url": "https://www.dubaichambers.com/en/web/dubai-chamber-of-digital-economy/create-ai-agents"
+        "label": "Current Chamber programme and timeline",
+        "url": "https://www.dubaichamberdigital.com/en/create-ai-agents"
       },
       {
-        "label": "Official registration",
-        "url": "https://myhub.dubaichamber.com/en/web/dubai-chamber-of-digital-economy/create-ai-agents-register-your-interest"
+        "label": "Official registration and terms",
+        "url": "https://www.dubaichamberdigital.com/en/create-ai-agents-register-your-interest"
+      },
+      {
+        "label": "October launch announcement",
+        "url": "https://protocol.dubai.ae/en/media-listing/news-events/hamdan-bin-mohammed-launches-create-ai-agents-championship-to-inspire-transformative-ideas-for-global-good/"
       }
     ],
     "format": "Multi-month competition; May 2027 finale"
