@@ -2368,5 +2368,38 @@
     ],
     "kind": "Festival & culture",
     "badge": "Interesting"
+  },
+  {
+    "id": "elevenlabs-voice-popup-dubai-2026",
+    "title": "ElevenLabs Dubai Pop-Up · live voice AI demos",
+    "host": "ElevenLabs",
+    "location": "Dubai Design District (d3), Dubai, UAE",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Voice AI",
+      "Developer Events"
+    ],
+    "role": "Visitor",
+    "durationDays": 2,
+    "dateStart": "2026-12-15",
+    "dateEnd": "2026-12-16",
+    "deadline": null,
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Free entry. The organizer offers fast-track RSVP and notes limited space.",
+    "costs": "No admission fee; purchases are optional.",
+    "eligibility": "Public pop-up. Use the organizer’s RSVP page for fast-track entry.",
+    "summary": "Try voice shopping in Arabic or English, test a dialect with a voice agent, and ask the ElevenLabs team questions. Open 10:00–17:00 UAE time each day.",
+    "caution": "The event page does not specify a unit number or show remaining capacity.",
+    "verifiedAt": "2026-11-30",
+    "links": [
+      {
+        "label": "ElevenLabs event details and RSVP",
+        "url": "https://events.elevenlabs.io/elevenlabspopupdubai"
+      }
+    ],
+    "kind": "Conference",
+    "badge": "Interesting"
   }
 ]
