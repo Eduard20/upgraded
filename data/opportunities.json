@@ -1,5 +1,51 @@
 [
   {
+    "id": "humanoid-hack-tokyo-3-2026",
+    "title": "Humanoid Hack Tokyo 3 · Build with real robots",
+    "host": "Orboh, with GMO AI & Robotics and RobotMateHub",
+    "location": "GMO Humanoid Lab, Cerulean Tower, Shibuya, Tokyo, Japan",
+    "region": "Asia",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Robotics",
+      "Hackathon"
+    ],
+    "kind": "Competition",
+    "role": "Builder",
+    "durationDays": 2,
+    "dateStart": "2026-12-19",
+    "dateEnd": "2026-12-20",
+    "deadline": "2026-12-13",
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Free entry; the organizer lists a JPY 30,000 total prize pool, not a travel grant.",
+    "costs": "Plan to cover flights and accommodation.",
+    "eligibility": "Teams of exactly five. Robotics experience is not required; at least one teammate needs Ubuntu. Six teams are selected.",
+    "summary": "Spend two days in Shibuya building and demonstrating a logistics task on a real Unitree G1 humanoid. Teams share three robots across three challenges.",
+    "format": "In-person kickoff and build on 19 December; build and live demo on 20 December.",
+    "caution": "Register individually via the organizer’s event page, then one representative submits all five names by 13 December at 23:59 Tokyo / 18:59 Dubai. The organizer offers Discord team matching. The current team form supersedes the older date on the series page. Results are 14 December, five days before the event. The form is bilingual; the on-site working language is not confirmed. Spectator access is waitlist only.",
+    "verifiedAt": "2026-12-01",
+    "links": [
+      {
+        "label": "Orboh official hackathon overview",
+        "url": "https://www.orboh.com/ja/humanoidhack/hackathon"
+      },
+      {
+        "label": "Current team application and deadline",
+        "url": "https://tally.so/r/44MMxX"
+      },
+      {
+        "label": "Organizer’s individual registration and team-matching instructions",
+        "url": "https://luma.com/929bbo10"
+      },
+      {
+        "label": "Demo day spectator waitlist",
+        "url": "https://luma.com/fvbbx29u"
+      }
+    ]
+  },
+  {
     "id": "aicd-app-agent-2027-uae",
     "title": "AICD Global Hackathon 2027 · App + Agent",
     "host": "AI Community Days",
