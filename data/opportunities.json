@@ -1,5 +1,46 @@
 [
   {
+    "id": "aicd-app-agent-2027-uae",
+    "title": "AICD Global Hackathon 2027 · App + Agent",
+    "host": "AI Community Days",
+    "location": "Online via Microsoft Teams; UAE entry route",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Hackathon"
+    ],
+    "kind": "Competition",
+    "role": "Builder",
+    "durationDays": null,
+    "dateStart": "2027-01-16",
+    "dateEnd": "2027-04-24",
+    "deadline": "2027-01-05",
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Free to enter. No cash prize or funding confirmed; the global winner receives a trophy.",
+    "costs": "Fully online. No travel required; team project expenses are not covered.",
+    "eligibility": "Teams of 2–5, age 18+, including professionals. Your team represents the country where most members live; ties use the team lead’s country.",
+    "summary": "Apply with an idea for a working app and an AI agent that does real work in it. Build from 16 January to 7 February. Selected teams give a live online demo in February.",
+    "format": "Three-week online build, followed by a 20-minute country or regional demo and later finals for teams that advance.",
+    "caution": "Apply by 5 January at 23:59 Paris time (6 January at 02:59 UAE). The UAE round needs at least five eligible teams and a confirmed lead and jury. Otherwise UAE teams enter the Asia and Middle East open round. Before kickoff, research and sketch only; do not build the submission yet.",
+    "verifiedAt": "2026-12-01",
+    "links": [
+      {
+        "label": "Open official call and team registration",
+        "url": "https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027"
+      },
+      {
+        "label": "UAE round",
+        "url": "https://www.aicommunitydays.ai/hackathon/united-arab-emirates"
+      },
+      {
+        "label": "Rules and submission milestones",
+        "url": "https://www.aicommunitydays.ai/hackathon/rules"
+      }
+    ]
+  },
+  {
     "id": "dutch-ai-2027",
     "title": "Dutch AI Conference · speaker call",
     "host": "Dutch AI Conference",
@@ -1399,7 +1440,7 @@
   },
   {
     "region": "UAE",
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-01",
     "id": "tatweer-al-dhafra-2026",
     "kind": "Competition",
     "title": "Tatweer Hackathon · Al Dhafra Edition 2",
@@ -1419,11 +1460,11 @@
     "format": "Build 1–19 December; selected Community teams demo 26 December, Environment teams 27 December",
     "availability": "open",
     "funding": "free",
-    "fundingSummary": "No entry fee; AED 100,000 advertised prize pool.",
-    "costs": "Local travel, accommodation and project costs are not confirmed covered.",
+    "fundingSummary": "Free entry; AED 100,000 advertised prize pool. The organizer says finalists receive travel and accommodation.",
+    "costs": "Project costs and expenses for non-finalists are not confirmed covered.",
     "eligibility": "Open to people in the UAE, with no nationality restriction. Enter solo or form a team of up to five. The separate Education track is for Al Dhafra school students.",
-    "summary": "Create environmental or community solutions, with finalists presenting in Liwa.",
-    "caution": "Four pass/fail submissions on 5, 10, 15 and 19 December: team and problem, plan and first build, working core with user feedback, then final demo and deck. Live check-ins are not stated on the published schedule. New code must be written during the event and submissions open-sourced. Registration closes 30 November. The 25–27 December demo days are open to the public.",
+    "summary": "Registration has closed and the build phase has started. The 25–27 December demos at Wedding Hall, Mezaira’a, Liwa are open to the public.",
+    "caution": "Dashboard check-ins on 5 and 10 December are not pass/fail. The working core on 15 December and final submission on 19 December are pass/fail. All submission deadlines are 23:59 UAE time. See the schedule for each track’s public demo date.",
     "links": [
       {
         "label": "Official event",
@@ -1444,6 +1485,10 @@
       {
         "label": "Free-entry FAQ",
         "url": "https://tatweerhackathon.com/faq"
+      },
+      {
+        "label": "Finalist travel and public demo information",
+        "url": "https://tatweerhackathon.com/"
       }
     ]
   },
