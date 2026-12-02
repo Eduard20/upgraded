@@ -1,5 +1,43 @@
 [
   {
+    "region": "UAE",
+    "verifiedAt": "2026-12-02",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Hackathon"
+    ],
+    "dateStart": "2026-12-08",
+    "dateEnd": "2026-12-11",
+    "deadline": null,
+    "durationDays": 4,
+    "availability": "open",
+    "badge": "Interesting",
+    "id": "gitex-aws-ai-training-academy-2026",
+    "title": "GITEX × AWS AI Academy · Learn and Build Days",
+    "host": "GITEX Global and Amazon Web Services",
+    "location": "Dubai Exhibition Centre, Expo City Dubai, UAE",
+    "kind": "Course",
+    "role": "Builder",
+    "funding": "unknown",
+    "fundingSummary": "The Academy form does not show an entry fee or confirm which GITEX badge is needed.",
+    "costs": "Check badge requirements and any fees before buying a GITEX pass. Bring a laptop and charger.",
+    "eligibility": "In person, 18+. Choose any combination of days on the Academy form; AWS may vet requests.",
+    "summary": "On 9 or 11 December, build a solution in a team with AWS specialists, then demo it for judging. On 8 or 10 December, explore RAG, agent frameworks and Bedrock AgentCore memory and observability.",
+    "format": "10:00–17:00 UAE time; two repeat Learn Days and two repeat Build Days. Choose one Build Day if you only want to compete in the team challenge.",
+    "caution": "Registration is open but places are limited. The organiser has not published a submission cutoff or guaranteed admission; the Academy form is separate from general GITEX ticketing.",
+    "links": [
+      {
+        "label": "Official programme and venue",
+        "url": "https://www.gitex.com/aws-training"
+      },
+      {
+        "label": "Official Academy registration form",
+        "url": "https://mktg.gitex.com/AWS-AiTraining26"
+      }
+    ]
+  },
+  {
     "id": "humanoid-hack-tokyo-3-2026",
     "title": "Humanoid Hack Tokyo 3 · Build with real robots",
     "host": "Orboh, with GMO AI & Robotics and RobotMateHub",
