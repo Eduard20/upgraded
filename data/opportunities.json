@@ -1,5 +1,51 @@
 [
   {
+    "id": "icra-seoul-cloud-robotics-2027",
+    "title": "IEEE ICRA Seoul · Cloud Robotics Competition",
+    "host": "IEEE ICRA / RGMC with KTH CloudGripper",
+    "location": "Coex, Seoul, South Korea",
+    "region": "Asia",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Robotics"
+    ],
+    "kind": "Competition",
+    "role": "Builder",
+    "durationDays": 3,
+    "dateStart": "2027-05-25",
+    "dateEnd": "2027-05-27",
+    "deadline": "2027-02-12",
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Competition entry fee, pass requirements and travel support are not confirmed.",
+    "costs": "The main conference lists a US$1,100 early-bird non-member pass. It is not confirmed whether competitors need it; check before purchasing.",
+    "eligibility": "Industry and academic entrants are welcome. Teams of up to five. Designs must operate autonomously; no manual control during scored runs.",
+    "summary": "Use remote access to KTH robot arm cells to build solutions that push and assemble objects into a target shape under a time limit.",
+    "format": "Advance build work with real robot arms. Seoul competition runs 25–27 May; the general schedule lists setup and dry runs on 23–24 May.",
+    "caution": "Applications are reviewed weekly and close 12 February at 15:59 Dubai time (11 February 23:59 AoE). The Cloud Robotics track’s exact on-site commitment is not confirmed. This is not a three-day build from scratch.",
+    "verifiedAt": "2026-12-02",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official track and hardware details",
+        "url": "https://sites.google.com/view/rgmcomp/competition/tracks"
+      },
+      {
+        "label": "Official application and template",
+        "url": "https://sites.google.com/view/rgmcomp/competition/application"
+      },
+      {
+        "label": "Competition dates",
+        "url": "https://sites.google.com/view/rgmcomp"
+      },
+      {
+        "label": "Conference pass prices (separate)",
+        "url": "https://2027.ieee-icra.org/attend/registration-information/"
+      }
+    ]
+  },
+  {
     "region": "UAE",
     "verifiedAt": "2026-12-02",
     "topics": [
