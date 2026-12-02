@@ -2092,12 +2092,12 @@
     "deadline": "2027-01-28",
     "availability": "open",
     "funding": "conditional",
-    "fundingSummary": "One complimentary Standard Pass for one person per accepted showcase team.",
-    "costs": "Bring your own demo equipment. A second pass is not included; the listed Standard ticket is €399 plus VAT. No travel or hotel coverage is stated.",
+    "fundingSummary": "Approved Showcase teams get one free Standard Pass. A separately selected Indie Pitch presenter gets one too, but a presenter who already has a Showcase pass uses the same pass.",
+    "costs": "An approved Showcase teammate gets a free second Standard Pass with a confirmed social post, or the guide lists €99 without a post. Regular Standard is listed at €399 plus VAT and excludes the networking dinner. Bring demo equipment; no travel or lodging coverage is stated.",
     "eligibility": "Apply with a playable build or gameplay video. Works in progress are welcome. Acceptance and eligibility for an already-released iOS title are not confirmed.",
     "summary": "Demo an original game to attendees, pitch live to an expert jury, or apply for both.",
-    "caution": "The exact application cutoff time and Dubai-specific terms for a second pass are not published.",
-    "verifiedAt": "2026-11-19",
+    "caution": "28 January applies to Showcase and Indie Pitch, with no published cutoff time. Step Dubai’s main programme overlaps on 4 February. See the separate volunteer listing for shift-based conference access.",
+    "verifiedAt": "2026-12-02",
     "links": [
       {
         "label": "Official event",
@@ -2110,6 +2110,50 @@
       {
         "label": "Participant guide",
         "url": "https://wnhub.io/showcase-guide-page"
+      },
+      {
+        "label": "Step Dubai programme overlap",
+        "url": "https://stepconference.com/dubai/2027/about"
+      }
+    ],
+    "kind": "Conference",
+    "badge": "Interesting"
+  },
+  {
+    "id": "wn-dubai-volunteer-2027",
+    "title": "WN Dubai ’27 · Volunteer route",
+    "host": "WN Media Group",
+    "location": "Sheraton Grand Hotel, Dubai, UAE",
+    "region": "UAE",
+    "topics": [
+      "Game development",
+      "Entrepreneurship"
+    ],
+    "role": "Volunteer",
+    "durationDays": 2,
+    "dateStart": "2027-02-04",
+    "dateEnd": "2027-02-05",
+    "deadline": null,
+    "availability": "open",
+    "funding": "conditional",
+    "fundingSummary": "Confirmed volunteers receive free conference access. The coordinator confirms the pass and activities included.",
+    "costs": "Requires an agreed volunteer shift; travel and lodging coverage are not stated.",
+    "eligibility": "Applications are reviewed. Previous event experience is not required. Give your available days and ask about a partial-day shift or preferred role.",
+    "summary": "Help with registration, guest navigation or other on-site activities alongside the games conference team.",
+    "caution": "No public volunteer cutoff or remaining slots verified. Step Dubai’s main programme overlaps on 4 February; check shift times before planning to attend both.",
+    "verifiedAt": "2026-12-02",
+    "links": [
+      {
+        "label": "Official volunteer application",
+        "url": "https://wnhub.io/dubai-27-volunteers-page"
+      },
+      {
+        "label": "Volunteer guide and shift details",
+        "url": "https://wnhub.io/volunteer-guide-page"
+      },
+      {
+        "label": "Step Dubai programme overlap",
+        "url": "https://stepconference.com/dubai/2027/about"
       }
     ],
     "kind": "Conference",
