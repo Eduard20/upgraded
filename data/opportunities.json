@@ -1,5 +1,46 @@
 [
   {
+    "id": "dubai-ai-copilot-summit-2027",
+    "kind": "Conference",
+    "title": "Dubai AI and Copilot Innovations Summit · volunteer or speak",
+    "host": "D365 User Group Middle East and AI Community Days",
+    "location": "Amity University Dubai, Dubai International Academic City, UAE",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering"
+    ],
+    "role": "Volunteer or speaker",
+    "durationDays": 1,
+    "dateStart": "2027-01-23",
+    "dateEnd": "2027-01-23",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Volunteer and speaker pass terms and expense coverage are not published.",
+    "costs": "Confirm any pass requirements with the organiser before making plans.",
+    "eligibility": "Offer to help with attendees, rooms or speakers, or submit a proposal for an in-person talk or workshop.",
+    "summary": "Work alongside the local AI community without preparing a talk. Ask about a defined shift supporting speakers or demos in the Copilot Studio and AI agents track.",
+    "format": "In person, 09:00–18:00 Dubai time. Speaker formats: 30 or 45 minutes, or a two-hour workshop.",
+    "caution": "Speaker proposals close 31 December 2026 at 23:59 Dubai time. Volunteer cutoff, shift length and track assignments are not published.",
+    "verifiedAt": "2026-12-03",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official programme and venue",
+        "url": "https://www.aicommunitydays.ai/events/dubai-ai-copilot-summit-2027"
+      },
+      {
+        "label": "Offer to volunteer",
+        "url": "https://www.aicommunitydays.ai/contact?event=dubai-ai-copilot-summit-2027&subject=volunteer"
+      },
+      {
+        "label": "Official call for speakers",
+        "url": "https://aicommunitydays.ai/cfp/dubai-ai-copilot-summit-2027"
+      }
+    ]
+  },
+  {
     "id": "synapse-helsinki-2027-cfp",
     "kind": "Speaker call",
     "title": "Synapse AI Summit Helsinki · speaker call",
