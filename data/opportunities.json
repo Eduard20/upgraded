@@ -1,5 +1,42 @@
 [
   {
+    "id": "synapse-helsinki-2027-cfp",
+    "kind": "Speaker call",
+    "title": "Synapse AI Summit Helsinki · speaker call",
+    "host": "Synapse AI Group",
+    "location": "Sokos Tripla Conference Centre, Helsinki, Finland",
+    "region": "Europe",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Leadership"
+    ],
+    "role": "Speaker",
+    "durationDays": 2,
+    "dateStart": "2027-05-17",
+    "dateEnd": "2027-05-18",
+    "deadline": "2026-12-06",
+    "availability": "open",
+    "funding": "partial",
+    "fundingSummary": "For one selected speaker per session: free speaker ticket, two hotel nights and up to €1,000 travel reimbursement from outside Europe.",
+    "costs": "Pay for travel upfront and retain receipts. Taxis are excluded; there is no speaker fee.",
+    "eligibility": "First-time speakers welcome. Submit one proposal and prepare a 10–30 second vertical pitch video.",
+    "summary": "An applied AI summit looking for evidence-backed talks. The Work and Decisions theme suits a case on when a voice agent hands a decision to a human.",
+    "caution": "Extended deadline: 6 December at 23:59 Helsinki time (7 December at 01:59 Dubai time). The organiser may pre-select strong proposals before the cutoff.",
+    "verifiedAt": "2026-12-03",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official speaker call and reimbursement terms",
+        "url": "https://synapsesummit.ai/speak"
+      },
+      {
+        "label": "Sessionize submission",
+        "url": "https://sessionize.com/synapseaisummit27/"
+      }
+    ]
+  },
+  {
     "id": "icra-seoul-cloud-robotics-2027",
     "title": "IEEE ICRA Seoul · Cloud Robotics Competition",
     "host": "IEEE ICRA / RGMC with KTH CloudGripper",
@@ -602,19 +639,23 @@
     "durationDays": 1,
     "dateStart": "2027-04-12",
     "dateEnd": "2027-04-12",
-    "deadline": "2026-11-30",
+    "deadline": "2027-01-10",
     "availability": "open",
     "funding": "partial",
     "fundingSummary": "Free ticket, speakers’ dinner, single hotel room for up to 3 nights (if travelling from outside Europe) and travel refunded up to €500 from outside Europe.",
     "costs": "Travel reimbursement is capped at €500 for speakers travelling from outside Europe. Up to three hotel nights; confirm visa and other meals separately.",
     "eligibility": "No age restriction stated. Practical talks and first-time speakers are welcome; sessions are 35–40 minutes in English.",
     "summary": "One-day applied-AI conference with a competitive speaking route.",
-    "caution": "CFP deadline November 30, 2026 (CET). Confirm the travel cap and exact award terms before accepting.",
-    "verifiedAt": "2026-11-02",
+    "caution": "Extended deadline: 10 January at 23:59 Bologna time (11 January at 02:59 Dubai time). Confirm reimbursement terms before accepting.",
+    "verifiedAt": "2026-12-03",
     "links": [
       {
         "label": "Official call for papers (Sessionize)",
         "url": "https://sessionize.com/dxday-2027-AI-edition/"
+      },
+      {
+        "label": "Organiser deadline extension",
+        "url": "https://www.dxday.it/call-for-papers-dxday/"
       }
     ]
   },
