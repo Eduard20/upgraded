@@ -1,5 +1,47 @@
 [
   {
+    "id": "unu-tokyo-genuine-ai-action-2026",
+    "kind": "Conference",
+    "title": "UN University Tokyo · Genuine AI Action Summit",
+    "host": "United Nations University, Asian Development Bank Institute and Asian Productivity Organization",
+    "location": "UN University Headquarters, Tokyo, Japan · online participation available by application",
+    "region": "Asia",
+    "topics": [
+      "AI",
+      "Governance",
+      "Leadership"
+    ],
+    "role": "Attendee",
+    "durationDays": 1,
+    "dateStart": "2026-12-12",
+    "dateEnd": "2026-12-12",
+    "deadline": null,
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Free participation with advance registration. Online applicants need approval.",
+    "costs": "No participation fee. Travel and lodging support are not stated.",
+    "eligibility": "Open registration form for government, industry and research participants, including private-sector AI developers. English proceedings with Japanese interpretation.",
+    "summary": "A UN-linked summit on applying AI governance in enterprises. The AI safety and evaluation session starts at 16:30 Tokyo (11:30 Dubai). Talks and networking rather than a build competition.",
+    "format": "12 December, 09:30–18:00 Tokyo (04:30–13:00 Dubai). The registration form explicitly lists in-person and online participation.",
+    "caution": "Submission does not guarantee a place. Approved applicants receive access instructions by email. No public registration cutoff or livestream link was confirmed.",
+    "verifiedAt": "2026-12-03",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "UN University programme",
+        "url": "https://unu.edu/event/apo-adbi-unu-ai-summit-2026-genuine-ai-action"
+      },
+      {
+        "label": "Official participant application",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=s389buwSlU2-8MHpRECHuehtpPlGCAVAoevMjKgOBRBURjBPWjdHNEI4TU8wM1A1VkszREtSMUJBMC4u"
+      },
+      {
+        "label": "ADBI event and audience details",
+        "url": "https://www.adb.org/adbi/events/apo-adbi-unu-ai-summit-2026"
+      }
+    ]
+  },
+  {
     "id": "dubai-ai-copilot-summit-2027",
     "kind": "Conference",
     "title": "Dubai AI and Copilot Innovations Summit · volunteer or speak",
