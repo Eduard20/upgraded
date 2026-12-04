@@ -273,8 +273,8 @@
     "eligibility": "Teams of 2–5, age 18+, including professionals. Your team represents the country where most members live; ties use the team lead’s country.",
     "summary": "Apply with an idea for a working app and an AI agent that does real work in it. Build from 16 January to 7 February. Selected teams give a live online demo in February.",
     "format": "Three-week online build, followed by a 20-minute country or regional demo and later finals for teams that advance.",
-    "caution": "Apply by 5 January at 23:59 Paris time (6 January at 02:59 UAE). The UAE round needs at least five eligible teams and a confirmed lead and jury. Otherwise UAE teams enter the Asia and Middle East open round. Before kickoff, research and sketch only; do not build the submission yet.",
-    "verifiedAt": "2026-12-01",
+    "caution": "Apply by 5 January at 23:59 Paris time (6 January at 02:59 UAE). The UAE round needs at least five eligible teams and a confirmed lead and jury. Otherwise UAE teams enter the Asia and Middle East open round. Before kickoff, research and sketch only; do not build the submission yet. Separately, you can offer to judge the UAE round online: about three hours of application review on 6–8 January, then live demos in February. Selection is by invitation; the jury form lists no deadline.",
+    "verifiedAt": "2026-12-04",
     "links": [
       {
         "label": "Open official call and team registration",
@@ -287,6 +287,10 @@
       {
         "label": "Rules and submission milestones",
         "url": "https://www.aicommunitydays.ai/hackathon/rules"
+      },
+      {
+        "label": "Official UAE jury application (separate from competing)",
+        "url": "https://aicommunitydays.ai/hackathon/jury?place=united-arab-emirates"
       }
     ]
   },
@@ -1660,7 +1664,7 @@
   },
   {
     "region": "UAE",
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-04",
     "id": "itu-ai-for-good-uae-2026",
     "kind": "Competition",
     "title": "ITU AI for Good Lab Hackathon · UAE",
@@ -1675,10 +1679,10 @@
     "role": "Team member",
     "dateStart": "2026-12-09",
     "dateEnd": "2026-12-09",
-    "deadline": "2026-11-05",
+    "deadline": "2026-11-10",
     "durationDays": null,
     "format": "ITU event listing: 9 December, 09:00–17:00 Dubai time, at the TDRA Dubai office",
-    "availability": "open",
+    "availability": "closed",
     "funding": "conditional",
     "fundingSummary": "Prizes include CHF 1,500, CHF 1,000 and CHF 600. Travel sponsorship is offered to selected overseas teams, not all entrants.",
     "costs": "Entry fee and local expenses are not stated.",
