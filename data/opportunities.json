@@ -1,5 +1,42 @@
 [
   {
+    "id": "gitex-cognition-ama-dubai-2026",
+    "kind": "Conference",
+    "title": "GITEX side event · Cognition live demo and AMA",
+    "host": "Cognition / Devin Events Dubai",
+    "location": "Savva Lounge, Dubai, UAE · exact address released after registration",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering"
+    ],
+    "role": "Attendee",
+    "durationDays": 1,
+    "dateStart": "2026-12-08",
+    "dateEnd": "2026-12-08",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Host approval is required; no admission fee is stated.",
+    "costs": "Confirm any fee and GITEX badge requirement before travelling.",
+    "eligibility": "For founders, engineers and builders. Send a separate RSVP request for each attendee; submitting is not confirmation.",
+    "summary": "Watch Cognition’s Nader Dabit demo coding agents and ask how agent-generated code and tests stay tied to changing requirements. This is a demo and Q&A, not a build competition.",
+    "format": "8 December, 18:00–20:00 Dubai time (14:00–16:00 UTC).",
+    "caution": "Places are limited. No RSVP deadline was published. Wait for approval and the exact address before travelling.",
+    "verifiedAt": "2026-12-06",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official GITEX side-event listing",
+        "url": "https://www.gitex.com/beyondthehalls-side-events"
+      },
+      {
+        "label": "Cognition host RSVP · approval required",
+        "url": "https://luma.com/anf817d1"
+      }
+    ]
+  },
+  {
     "id": "unu-tokyo-genuine-ai-action-2026",
     "kind": "Conference",
     "title": "UN University Tokyo · Genuine AI Action Summit",
