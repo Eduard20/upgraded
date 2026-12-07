@@ -1,5 +1,39 @@
 [
   {
+    "id": "twelve-data-hackathon-dubai-2026",
+    "kind": "Competition",
+    "title": "Twelve Data Hackathon · live market data",
+    "host": "Twelve Data",
+    "location": "Online (Dubai in-person seats full)",
+    "region": "UAE",
+    "topics": [
+      "Engineering",
+      "Hackathon",
+      "Finance"
+    ],
+    "role": "Solo builder",
+    "dateStart": "2026-12-12",
+    "dateEnd": "2026-12-13",
+    "deadline": null,
+    "durationDays": 1,
+    "format": "Pick 12 December (Go backend) or 13 December (full-stack); seven-hour build",
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "AED 12,000 prize per day; one month of Twelve Data Pro for submitters.",
+    "costs": "The organizer supplies a live market data feed. Entry fee is not stated.",
+    "eligibility": "Solo developers; no finance background required. Saturday requires Go; Sunday allows any stack. AI tools are permitted.",
+    "summary": "Build a real-time alert engine on Saturday or market charts with an agent-readable API on Sunday.",
+    "caution": "Both Dubai dates are full; only the online format is currently open. No separate registration cutoff is published.",
+    "verifiedAt": "2026-12-07",
+    "links": [
+      {
+        "label": "Organizer rules and online registration",
+        "url": "https://twelvedata.com/hackathon"
+      }
+    ],
+    "badge": "Interesting"
+  },
+  {
     "id": "gitex-cognition-ama-dubai-2026",
     "kind": "Conference",
     "title": "GITEX side event · Cognition live demo and AMA",
@@ -2440,7 +2474,7 @@
   },
   {
     "region": "UAE",
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-07",
     "topics": [
       "AI",
       "Engineering",
@@ -2450,7 +2484,7 @@
     "dateEnd": "2026-12-07",
     "deadline": null,
     "durationDays": 1,
-    "availability": "open",
+    "availability": "closed",
     "badge": "Interesting",
     "id": "nebius-builders-brews-dubai-2026",
     "title": "Nebius & Tavily · Builders & Brews Dubai",
@@ -2459,16 +2493,20 @@
     "kind": "Competition",
     "role": "Builder",
     "funding": "free",
-    "fundingSummary": "No entry fee; admission is approval-based.",
+    "fundingSummary": "Free event; new applications are waitlist-only.",
     "costs": "Bring a laptop and charger; travel is not covered.",
     "eligibility": "Solo builders and existing teams welcome; join a team on site if useful.",
     "summary": "Build an AI prototype in 90 minutes, then share a short demo and get feedback.",
     "format": "7 December, 16:00–21:00 UAE time",
-    "caution": "Request to attend through the organizer page. No published cutoff or guaranteed admission.",
+    "caution": "The host’s registration page lists the event as full. Join the waitlist rather than travelling without an acceptance.",
     "links": [
       {
-        "label": "Nebius event listing and attendance request",
+        "label": "Nebius event listing",
         "url": "https://nebius.com/events/gitex-global-dubai"
+      },
+      {
+        "label": "Host’s waitlist and event status",
+        "url": "https://luma.com/nebius-li11"
       }
     ]
   },
