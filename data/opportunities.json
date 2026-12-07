@@ -1,5 +1,42 @@
 [
   {
+    "id": "pydata-pycon-yerevan-2027-cfp",
+    "kind": "Speaker call",
+    "title": "PyData & PyCon Yerevan 2027 · speaker call",
+    "host": "American University of Armenia and PyData & PyCon Yerevan",
+    "location": "American University of Armenia, Yerevan, Armenia",
+    "region": "Asia",
+    "topics": [
+      "Data",
+      "Engineering",
+      "Python"
+    ],
+    "role": "Speaker",
+    "durationDays": 2,
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-19",
+    "deadline": "2027-04-05",
+    "availability": "open",
+    "funding": "conditional",
+    "fundingSummary": "Selected speakers receive free conference entry; limited discretionary travel and accommodation scholarships may be available.",
+    "costs": "Travel and accommodation are not guaranteed; confirm support before booking.",
+    "eligibility": "In-person talks and workshops; first-time speakers welcome. Practical Python and data case studies are encouraged.",
+    "summary": "Propose a 40-minute talk plus 10 minutes of Q&A, or a two-hour workshop, on practical Python and data work.",
+    "caution": "The organizer lists 5 April without an exact cutoff time. Write in your own voice: the submission form deprioritizes AI-generated proposals.",
+    "verifiedAt": "2026-12-07",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official call and proposal form",
+        "url": "https://pretalx.pycon.am/pydata-pycon-yerevan-2027/cfp"
+      },
+      {
+        "label": "Organizer dates and venue",
+        "url": "https://pycon.am/2027.html"
+      }
+    ]
+  },
+  {
     "id": "twelve-data-hackathon-dubai-2026",
     "kind": "Competition",
     "title": "Twelve Data Hackathon · live market data",
