@@ -275,7 +275,7 @@
   },
   {
     "region": "UAE",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-08",
     "topics": [
       "AI",
       "Engineering",
@@ -285,7 +285,7 @@
     "dateEnd": "2026-12-11",
     "deadline": null,
     "durationDays": 4,
-    "availability": "open",
+    "availability": "watchlist",
     "badge": "Interesting",
     "id": "gitex-aws-ai-training-academy-2026",
     "title": "GITEX × AWS AI Academy · Learn and Build Days",
@@ -294,19 +294,19 @@
     "kind": "Course",
     "role": "Builder",
     "funding": "unknown",
-    "fundingSummary": "The Academy form does not show an entry fee or confirm which GITEX badge is needed.",
-    "costs": "Check badge requirements and any fees before buying a GITEX pass. Bring a laptop and charger.",
+    "fundingSummary": "Registration is closed. The organiser does not list a fee or confirm the required badge.",
+    "costs": "For confirmed registrants: bring a laptop and charger. A general GITEX pass does not confirm Academy access.",
     "eligibility": "In person, 18+. Choose any combination of days on the Academy form; AWS may vet requests.",
     "summary": "On 9 or 11 December, build a solution in a team with AWS specialists, then demo it for judging. On 8 or 10 December, explore RAG, agent frameworks and Bedrock AgentCore memory and observability.",
     "format": "10:00–17:00 UAE time; two repeat Learn Days and two repeat Build Days. Choose one Build Day if you only want to compete in the team challenge.",
-    "caution": "Registration is open but places are limited. The organiser has not published a submission cutoff or guaranteed admission; the Academy form is separate from general GITEX ticketing.",
+    "caution": "The official Academy form says registration is closed. No public waitlist or walk-in access is confirmed.",
     "links": [
       {
         "label": "Official programme and venue",
         "url": "https://www.gitex.com/aws-training"
       },
       {
-        "label": "Official Academy registration form",
+        "label": "Official Academy form · registration closed",
         "url": "https://mktg.gitex.com/AWS-AiTraining26"
       }
     ]
