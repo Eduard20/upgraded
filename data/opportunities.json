@@ -1,5 +1,42 @@
 [
   {
+    "id": "wicode27-dubai-workshop-call",
+    "kind": "Speaker call",
+    "title": "WiCoDE27 Dubai · hands-on workshop call",
+    "host": "Dubai ACM-W Professional Chapter / Dubai ACM Chapter",
+    "location": "BITS Pilani, Dubai Campus, UAE",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Developer Events"
+    ],
+    "role": "Workshop facilitator",
+    "durationDays": 1,
+    "dateStart": "2027-04-08",
+    "dateEnd": "2027-04-08",
+    "deadline": "2027-01-15",
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Facilitator funding is not specified in the workshop call.",
+    "costs": "No proposal fee is stated.",
+    "eligibility": "The facilitator form accepts an organisation or a university affiliation. Submit a title, a description of up to 200 words, intended audience and a short bio.",
+    "summary": "Propose a 75–90 minute hands-on computing workshop for 8 April. A practical AI testing or engineering exercise would fit the format.",
+    "caution": "This is the workshop facilitator call, not the student Industry Challenge Sprint. No exact 15 January cutoff time is published.",
+    "verifiedAt": "2026-12-09",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official call · Take part → Call for Workshops",
+        "url": "https://dubai.acm.org/events/"
+      },
+      {
+        "label": "Workshop proposal form",
+        "url": "https://forms.gle/uFhUkpnUfMcd76n66"
+      }
+    ]
+  },
+  {
     "id": "pydata-pycon-yerevan-2027-cfp",
     "kind": "Speaker call",
     "title": "PyData & PyCon Yerevan 2027 · speaker call",
