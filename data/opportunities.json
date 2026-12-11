@@ -1,5 +1,38 @@
 [
   {
+    "id": "ai-beyond-earth-yerevan-2026",
+    "kind": "Conference",
+    "title": "AI Beyond Earth · Data Centers in Space",
+    "host": "Space42 Armenia",
+    "location": "Engineering City, 21/1 Bagrevand St, Yerevan, Armenia",
+    "region": "Armenia",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Space"
+    ],
+    "role": "Attendee",
+    "durationDays": 1,
+    "dateStart": "2026-12-18",
+    "dateEnd": "2026-12-18",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "No funding or travel support advertised.",
+    "costs": "AMD 2,000 for one ticket shown before payment.",
+    "eligibility": "Armenian-language event, ages 13+. Advance registration required; places are limited.",
+    "summary": "A seminar and audience Q&A on powering, cooling and maintaining data centres in orbit, with Areg Mickaelian (Byurakan Observatory), Tigran Shahverdyan (Bazoomq) and Hrant Khachatrian (YerevaNN), followed by an hour of networking.",
+    "caution": "Friday 18 December: doors 19:00, programme 19:30–21:30 Yerevan time. This is a discussion, not a build session or speaker call.",
+    "verifiedAt": "2026-12-11",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Organiser details and ticket registration",
+        "url": "https://esora.app/en/events/ai-beyond-earth-6e82b2d7"
+      }
+    ]
+  },
+  {
     "id": "wicode27-dubai-workshop-call",
     "kind": "Speaker call",
     "title": "WiCoDE27 Dubai · hands-on workshop call",
