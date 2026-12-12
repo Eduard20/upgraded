@@ -1,5 +1,38 @@
 [
   {
+    "id": "ai-tinkerers-dubai-december-demo-day-2026",
+    "kind": "Conference",
+    "title": "AI Tinkerers Dubai · December Demo Day",
+    "host": "AI Tinkerers Dubai",
+    "location": "Dubai, UAE (venue shared with approved attendees)",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Developer Events"
+    ],
+    "role": "Attendee",
+    "durationDays": 1,
+    "dateStart": "2026-12-13",
+    "dateEnd": "2026-12-13",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Travel support is not advertised.",
+    "costs": "Free; advance approval required.",
+    "eligibility": "Attendees need recent public GitHub activity and organiser approval. Entry requires the QR code in the approval email.",
+    "summary": "Technical live demos on AI testing and evaluation, a local browser transcriber and a Mac voice project, followed by a science-fair session to talk with builders.",
+    "caution": "Sunday 13 December: doors 11:30, programme 12:00–14:30 Dubai time. The attendee application is visible, but places are limited and seats are not confirmed. Demo proposals closed on 11 December.",
+    "verifiedAt": "2026-12-12",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official agenda and attendee application",
+        "url": "https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-december-demo-day"
+      }
+    ]
+  },
+  {
     "id": "ai-beyond-earth-yerevan-2026",
     "kind": "Conference",
     "title": "AI Beyond Earth · Data Centers in Space",
