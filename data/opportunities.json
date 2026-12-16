@@ -1,5 +1,42 @@
 [
   {
+    "id": "ingeniq-production-agent-engineering-dubai-2027",
+    "kind": "Course",
+    "title": "IngeniQ Academy · Production Agent Engineering",
+    "host": "IngeniQ Academy / QNA Events",
+    "location": "Dubai, UAE (venue to be announced)",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Developer Events"
+    ],
+    "role": "Participant",
+    "durationDays": 2,
+    "dateStart": "2027-01-30",
+    "dateEnd": "2027-01-31",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "No funding or travel support advertised.",
+    "costs": "AED 2,500 early bird through 25 December 2026; AED 2,750 afterwards.",
+    "eligibility": "For experienced technical practitioners and engineering leaders. Intermediate Python and working familiarity with APIs and JSON expected.",
+    "summary": "Two-day hands-on workshop for 15–25 participants on building reliable agents, with tool integration, state and memory, evaluation, observability and deployment.",
+    "caution": "Registration form is live; a seat is not confirmed by the form alone. Venue, daily hours and final registration cutoff are not published. This is paid training, not a competition.",
+    "verifiedAt": "2026-12-16",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official agenda and pricing",
+        "url": "https://qna-events.com/ingeniq-workshop/"
+      },
+      {
+        "label": "Organiser registration form",
+        "url": "https://qna-events.com/ingeniq-workshop-book-your-seat/"
+      }
+    ]
+  },
+  {
     "id": "ai-tinkerers-dubai-december-demo-day-2026",
     "kind": "Conference",
     "title": "AI Tinkerers Dubai · December Demo Day",
