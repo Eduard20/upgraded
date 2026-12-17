@@ -1,5 +1,43 @@
 [
   {
+    "id": "escape-velocity-society-uae-presenter-2027",
+    "kind": "Speaker call",
+    "title": "Escape Velocity Society · AI project presenter call (apply by 8 January)",
+    "host": "Escape Velocity Society",
+    "location": "Dubai or Abu Dhabi, UAE (first venue not announced)",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Developer Events"
+    ],
+    "role": "Presenter applicant",
+    "durationDays": 1,
+    "dateStart": null,
+    "dateEnd": null,
+    "deadline": "2027-01-08",
+    "availability": "watchlist",
+    "funding": "free",
+    "fundingSummary": "No fee for a seat. Applications to present at the first evening are open.",
+    "costs": "No entry fee. Travel support is not advertised.",
+    "eligibility": "Apply with a finished project built with AI agents or an idea in progress. The form requires a work link, LinkedIn or X profile and a one-line project description.",
+    "summary": "Present your project for 10 minutes, discuss it for 10 minutes, then brainstorm with the room. Revenue is not required to present an idea.",
+    "format": "In person; presentations begin in late January 2027.",
+    "caution": "8 January is the first-evening application deadline, not the event date. No cutoff hour, exact date or venue has been published. The organiser vets applications and invites selected presenters.",
+    "verifiedAt": "2026-12-17",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official presenter application",
+        "url": "https://escapevelocitysociety.com/present"
+      },
+      {
+        "label": "Official evening format and fee",
+        "url": "https://escapevelocitysociety.com/format"
+      }
+    ]
+  },
+  {
     "id": "ingeniq-production-agent-engineering-dubai-2027",
     "kind": "Course",
     "title": "IngeniQ Academy · Production Agent Engineering",
