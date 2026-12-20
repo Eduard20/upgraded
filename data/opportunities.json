@@ -3084,5 +3084,43 @@
     ],
     "kind": "Conference",
     "badge": "Interesting"
+  },
+  {
+    "id": "hsil-health-ai-hackathon-dubai-2027",
+    "kind": "Competition",
+    "title": "Harvard HSIL Hackathon 2027 · Dubai hub",
+    "host": "Harvard Health Systems Innovation Lab · Dubai hub: MBRU and American University of Sharjah",
+    "location": "Dubai, UAE (exact venue not yet listed)",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Health",
+      "Hackathon"
+    ],
+    "role": "Builder",
+    "durationDays": 2,
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-17",
+    "deadline": "2027-01-30",
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "No application, registration or participation fee.",
+    "costs": "No travel or accommodation coverage stated for local participants.",
+    "eligibility": "Technologists and other professionals may apply solo or with a team. No existing idea or prototype is required.",
+    "summary": "Build and pitch an AI prototype for a health-system challenge at the in-person Dubai hub on 16–17 April. Apply to the hub you plan to attend.",
+    "caution": "30 January is Harvard’s global application deadline; no cutoff hour is published. The exact Dubai venue, local preparation schedule and form’s live Dubai option were not verified. Selection is required.",
+    "verifiedAt": "2026-12-20",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Harvard programme, Dubai hub and Apply Now button",
+        "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/"
+      },
+      {
+        "label": "Official applicant guide",
+        "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Applicant_Guide_2027_1.pdf#page=2"
+      }
+    ]
   }
 ]
