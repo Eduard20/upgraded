@@ -1,5 +1,86 @@
 [
   {
+    "id": "mbzuai-iaai-hackathon-2027",
+    "kind": "Competition",
+    "title": "MBZUAI IAAI Hackathon · agents and AI safeguards",
+    "host": "MBZUAI Institute of Agriculture and Artificial Intelligence",
+    "location": "Primarily online; winning teams invited to Abu Dhabi, UAE",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Competition"
+    ],
+    "role": "Competitor",
+    "durationDays": 2,
+    "dateStart": "2027-01-27",
+    "dateEnd": "2027-01-28",
+    "deadline": "2027-01-19",
+    "availability": "open",
+    "funding": "conditional",
+    "fundingSummary": "US$11,500 in total competitive prizes; the top three teams are invited to present in Abu Dhabi, with capped conference travel and participation support.",
+    "costs": "No entry fee is stated; teams provide their own primary hardware. Limited compute credits/resources and mentoring are available.",
+    "eligibility": "Open to professionals, developers, researchers, students and domain experts interested in smallholder agriculture. Teams of two to five; each member registers separately with the same team name.",
+    "summary": "Build a working prototype in two days. Tracks include specialised reusable farming-advice agent skills and evaluation/guardrails to prevent harmful or impractical AI advice. Submit demo, README and impact summary; pitch on day two.",
+    "format": "Online; optional office hours 25 January, packet release 6 January, onboarding 13 January and platform readiness check 20 January. Final pitches and winners 28 January.",
+    "caution": "Registration closes 19 January at 23:59 Dubai time. In-person support sites and precise daily hours are not published. Open-source work is encouraged; prizes and Abu Dhabi visit are conditional on winning. Live registration form verified.",
+    "verifiedAt": "2026-12-25",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official tracks, eligibility and timeline",
+        "url": "https://mbzuai.ac.ae/research/our-institutes-centers/institute-agriculture-artificial-intelligence/iaai-hackathon"
+      },
+      {
+        "label": "Official individual team-member registration",
+        "url": "https://forms.cloud.microsoft/r/kXMDDc0v2U"
+      }
+    ]
+  },
+  {
+    "id": "10dx-uae-future-bank-spotlight-2027",
+    "kind": "Conference",
+    "title": "10DX UAE · Future Bank Spotlight team recognition",
+    "host": "10DX Summit",
+    "location": "Dubai, UAE (specific venue not announced)",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Leadership",
+      "FinTech"
+    ],
+    "role": "Bank team applicant",
+    "durationDays": 1,
+    "dateStart": "2027-03-30",
+    "dateEnd": "2027-03-30",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "No participation or travel funding advertised.",
+    "costs": "Invitation-only; participation fee and expense terms not published.",
+    "eligibility": "Banks may propose live or in-progress technology initiatives. Selected teams must attend with at least three bank representatives including a senior technology/transformation leader and contributors.",
+    "summary": "Curated editorial recognition for bank transformation teams, with written/video interview, potential on-stage recognition and peer exchange. Banking summit agenda covers agentic AI governance, reusable platforms and AI economics.",
+    "format": "In person on 30 March; organiser agenda lists 08:00–14:15 Dubai time.",
+    "caution": "Not a hackathon, competitive award or guaranteed speaking slot. Live initiative form verified; selection, venue, fee and cutoff are unconfirmed. Obtain appropriate bank approval for any submitted or published initiative.",
+    "verifiedAt": "2026-12-25",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official UAE summit agenda",
+        "url": "https://www.10dxsummit.com/events/uae"
+      },
+      {
+        "label": "Official Future Bank Spotlight criteria",
+        "url": "https://www.10dxsummit.com/future-bank-spotlight"
+      },
+      {
+        "label": "Share an initiative form",
+        "url": "https://tally.so/r/jeMKdx"
+      }
+    ]
+  },
+  {
     "id": "escape-velocity-society-uae-presenter-2027",
     "kind": "Speaker call",
     "title": "Escape Velocity Society · AI project presenter call (apply by 8 January)",
@@ -348,10 +429,10 @@
     "fundingSummary": "Volunteer and speaker pass terms and expense coverage are not published.",
     "costs": "Confirm any pass requirements with the organiser before making plans.",
     "eligibility": "Offer to help with attendees, rooms or speakers, or submit a proposal for an in-person talk or workshop.",
-    "summary": "Work alongside the local AI community without preparing a talk. Ask about a defined shift supporting speakers or demos in the Copilot Studio and AI agents track.",
+    "summary": "Practical talks and demos across four Microsoft AI tracks, including Copilot Studio and agents. Raheeza Khan (Fidelity United Insurance) is confirmed for “Beyond Chatbots: Engineering Reliable AI Agents for Real-World Enterprise Automation”; volunteer or propose an in-person talk/workshop.",
     "format": "In person, 09:00–18:00 Dubai time. Speaker formats: 30 or 45 minutes, or a two-hour workshop.",
-    "caution": "Speaker proposals close 31 December 2026 at 23:59 Dubai time. Volunteer cutoff, shift length and track assignments are not published.",
-    "verifiedAt": "2026-12-03",
+    "caution": "Speaker proposals close 31 December 2026 at 23:59 Dubai time. Raheeza Khan's exact session time, volunteer cutoff, shift length, and track assignments are not published.",
+    "verifiedAt": "2026-12-25",
     "badge": "Interesting",
     "links": [
       {
@@ -365,6 +446,10 @@
       {
         "label": "Official call for speakers",
         "url": "https://aicommunitydays.ai/cfp/dubai-ai-copilot-summit-2027"
+      },
+      {
+        "label": "Confirmed enterprise AI agents speaker",
+        "url": "https://www.aicommunitydays.ai/speakers/raheeza-khan"
       }
     ]
   },
