@@ -1,5 +1,45 @@
 [
   {
+    "id": "world-bank-public-ai-procurement-2027-cfp",
+    "kind": "Speaker call",
+    "title": "World Bank · Public AI Procurement Symposium",
+    "host": "World Bank Group / George Washington University Law School",
+    "location": "Washington, DC, United States (virtual participation option)",
+    "region": "North America",
+    "topics": [
+      "AI",
+      "Policy",
+      "Law",
+      "Governance",
+      "Technology"
+    ],
+    "role": "Contributor / speaker applicant",
+    "durationDays": 1,
+    "dateStart": "2027-05-11",
+    "dateEnd": "2027-05-11",
+    "deadline": "2027-01-29",
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "Participants cover their travel and accommodation costs.",
+    "costs": "Self-funded travel and accommodation; no participation fee stated.",
+    "eligibility": "Open to practitioners and scholars from relevant disciplines, including private-sector technologists. Submit a 300–500-word proposal and brief biography; disclose any generative AI used in preparation.",
+    "summary": "Contribute practical research or a technology demonstration on how public buyers evaluate and govern AI systems. One possible topic is repeatable bilingual voice AI acceptance testing after model updates.",
+    "format": "One-day symposium with an option for virtual participation; remote presentation eligibility unconfirmed.",
+    "caution": "Proposals due 29 January (no exact cutoff hour stated); selection by 19 February; selected contributors submit an essay by 5 April. Confirm remote speaking and any fee before committing.",
+    "verifiedAt": "2026-12-26",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official World Bank symposium and call",
+        "url": "https://www.worldbank.org/en/brief/2026/12/15/symposium-on-global-risk-governance-in-public-ai-procurement-legal-perspectives"
+      },
+      {
+        "label": "Full call and submission guidelines",
+        "url": "https://www.worldbank.org/content/dam/documents/sanctions/other-documents/2026/dec/CallforContributionSymposiumfinal.pdf#page=5"
+      }
+    ]
+  },
+  {
     "id": "ai-tinkerers-dubai-january-demo-day-2027",
     "kind": "Conference",
     "title": "AI Tinkerers Dubai · January Demo Day",
