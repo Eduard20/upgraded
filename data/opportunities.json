@@ -1,5 +1,43 @@
 [
   {
+    "id": "ai-tinkerers-dubai-january-demo-day-2027",
+    "kind": "Conference",
+    "title": "AI Tinkerers Dubai · January Demo Day",
+    "host": "AI Tinkerers Dubai",
+    "location": "Dubai, UAE (venue shared with approved attendees)",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Developer Events"
+    ],
+    "role": "Attendee or technical demo presenter",
+    "durationDays": 1,
+    "dateStart": "2027-01-31",
+    "dateEnd": "2027-01-31",
+    "deadline": null,
+    "availability": "open",
+    "funding": "unknown",
+    "fundingSummary": "No travel support advertised.",
+    "costs": "Free; limited seats and organiser approval required.",
+    "eligibility": "Recent, real, public GitHub activity is required for every attendee and presenter. Entry is by QR code from the approval email.",
+    "summary": "Live technical demonstrations of working AI builds, followed by one-to-one Science Fair table demos and discussions with engineers. Apply to attend or propose a lightning demo or a Science Fair table. No slides or sales pitches.",
+    "format": "In person Sunday 31 January: doors 11:30, programme 12:00–14:30 Dubai time. Main-stage demos up to 15 minutes, then questions; Science Fair follows.",
+    "caution": "Demo proposals close 25 January at 21:00 Dubai time (17:00 UTC), with rolling review. This is not an attendee RSVP deadline. Proposal asks for the build, technology stack and a technical lesson; public project link where available, short walkthrough video strongly recommended. No confirmed place until approval.",
+    "verifiedAt": "2026-12-26",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official event and attendee application",
+        "url": "https://dubai.aitinkerers.org/p/ai-tinkerers-dubai-january-demo-day"
+      },
+      {
+        "label": "Official demo proposal form",
+        "url": "https://dubai.aitinkerers.org/meetup/mu_piwx27YvfMk/speaking"
+      }
+    ]
+  },
+  {
     "id": "mbzuai-iaai-hackathon-2027",
     "kind": "Competition",
     "title": "MBZUAI IAAI Hackathon · agents and AI safeguards",
