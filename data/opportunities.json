@@ -1,5 +1,48 @@
 [
   {
+    "id": "worldef-dubai-top-voice-2027",
+    "kind": "Speaker call",
+    "title": "WORLDEF Dubai · Ecom Top Voice speaker competition",
+    "host": "WORLDEF",
+    "location": "Dubai CommerCity, Dubai, UAE",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Leadership",
+      "FinTech",
+      "Engineering"
+    ],
+    "role": "Speaker competition applicant",
+    "durationDays": 3,
+    "dateStart": "2027-01-26",
+    "dateEnd": "2027-01-28",
+    "deadline": "2027-01-04",
+    "availability": "open",
+    "funding": "free",
+    "fundingSummary": "Free competition entry; selected speakers receive an event speaker badge. Travel and accommodation are self-funded.",
+    "costs": "No application or voting fee; no cash prize stated.",
+    "eligibility": "Individual applicants aged 18 or older from any country with experience in AI, retail, e-commerce, payments, logistics or marketing technology. English-language talk; prior speaking experience not required.",
+    "summary": "Compete for a speaking slot at the commerce expo's case-study stage. AI and payment technology are relevant themes. Submit a profile, photograph and a concise original talk proposal; selection is via jury review followed by public voting.",
+    "format": "In person 26–28 January; applications close 4 January 23:59 Dubai time. Voting 5–13 January; winners announced 14 January.",
+    "caution": "Not a technical hackathon. Winning depends on public support, not just technical merit; approval alone is not a stage invitation. Approved profiles and talk abstracts become public, and organisers may use submissions for promotion. Confirm employer approval before sharing workplace material. Review voting terms, which differ from some competition-page wording.",
+    "verifiedAt": "2026-12-27",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official competition and application",
+        "url": "https://topvoice.worldef.com/dubai-2027"
+      },
+      {
+        "label": "Official event programme",
+        "url": "https://worldef.com/events/worldef-dubai-2027/"
+      },
+      {
+        "label": "Participation and voting terms",
+        "url": "https://topvoice.worldef.com/legal/terms"
+      }
+    ]
+  },
+  {
     "id": "world-bank-public-ai-procurement-2027-cfp",
     "kind": "Speaker call",
     "title": "World Bank · Public AI Procurement Symposium",
