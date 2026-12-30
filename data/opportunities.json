@@ -1,5 +1,44 @@
 [
   {
+    "id": "deriv-build-the-future-2027",
+    "kind": "Competition",
+    "title": "Deriv · Build the Future AI Hackathon",
+    "host": "Deriv / Finserv Solutions L.L.C-FZ",
+    "location": "Deriv Dubai office, UAE; online option",
+    "region": "UAE",
+    "topics": [
+      "AI",
+      "Engineering",
+      "Competition",
+      "Developer Events"
+    ],
+    "role": "Competitor",
+    "durationDays": 3,
+    "dateStart": "2027-02-05",
+    "dateEnd": "2027-02-07",
+    "deadline": "2027-02-01",
+    "availability": "open",
+    "funding": "conditional",
+    "fundingSummary": "Up to US$20,000 across cash and partner AI/cloud credits; allocation not yet announced. Travel is self-funded.",
+    "costs": "Free to participate under platform terms unless event rules specify otherwise. Onsite food and mentors provided.",
+    "eligibility": "AI builders aged 18+, including professionals, engineers and founders. Teams of one to three; every member applies individually with a GitHub profile. Selection and sanctions screening apply; excluded territories and additional event-specific rules must be checked before applying. Deriv employees, immediate family and event vendors are excluded.",
+    "summary": "A 30-hour build sprint from an empty repository with AI as the core of the product. Five challenge tracks revealed 2 February. Top 15 teams demo to Deriv technical and executive leaders; standout builders may receive optional fast-track interviews.",
+    "format": "Applications close 1 February at 23:59 Dubai time. Build starts 5 February 18:00; submission by 6 February 23:59; finalist presentations 7 February 10:00. Onsite or online.",
+    "caution": "Selection required; accepted participants must confirm within three days. Project submissions can be cloned and run for judging. Winners retain ownership but grant a worldwide royalty-free licence including Deriv business use. Use only independently owned work and synthetic data; no real money, client data or financial advice. Read event rules before registering; sign-in required.",
+    "verifiedAt": "2026-12-30",
+    "badge": "Interesting",
+    "links": [
+      {
+        "label": "Official hackathon details and application",
+        "url": "https://hackathon.deriv.com/hackathon"
+      },
+      {
+        "label": "Official eligibility and intellectual property terms",
+        "url": "https://hackathon.deriv.com/terms"
+      }
+    ]
+  },
+  {
     "id": "worldef-dubai-top-voice-2027",
     "kind": "Speaker call",
     "title": "WORLDEF Dubai · Ecom Top Voice speaker competition",
